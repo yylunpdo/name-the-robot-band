@@ -15,4 +15,4 @@ python3 main.py
 cat /output/entry.txt
 ```
 
-Pure Python standard library, deterministic: every run writes the same single line to `/output/entry.txt`.
+Pure Python standard library, deterministic: every run writes the same single line to `/output/entry.txt`. Before writing, `main.py` enforces the bounty gate itself — the entry must be non-blank and at most 200 characters — so a bad line fails loudly instead of shipping an entry the judge would never read.
